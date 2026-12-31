@@ -4,6 +4,10 @@
   "webDir": "www",
   "server": {
     "url": "https://base44.app",
-    "cleartext": true
+    "cleartext": true,
+    "allowNavigation": [
+      "bsm-quick-drop-ac3293b5.base44.app",
+      "*.base44.app"
+    ]
   }
 }
