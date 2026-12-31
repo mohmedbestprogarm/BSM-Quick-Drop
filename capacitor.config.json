@@ -1,0 +1,9 @@
+{
+  "appId": "com.bsm.quickdrop",
+  "appName": "BSM Quick Drop",
+  "webDir": "www",
+  "server": {
+    "url": "https://base44.app",
+    "cleartext": true
+  }
+}
