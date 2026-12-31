@@ -3,7 +3,7 @@
   "appName": "BSM Quick Drop",
   "webDir": "www",
   "server": {
-    "url": "https://base44.app",
+    "url": "https://bsm-quick-drop-ac3293b5.base44.app",
     "cleartext": true,
     "allowNavigation": [
       "bsm-quick-drop-ac3293b5.base44.app",
